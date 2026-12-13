@@ -31,5 +31,5 @@ An automated desktop application built with **Python, Playwright, and Tkinter** 
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/mcukittipong-prog/smart-lead-scraper.git](https://github.com/yourusername/smart-lead-scraper.git)
+   git clone https://github.com/mcukittipong-prog/smart-lead-scraper.git
    cd smart-lead-scraper
